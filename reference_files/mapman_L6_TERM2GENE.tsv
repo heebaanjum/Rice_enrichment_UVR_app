@@ -1,0 +1,944 @@
+TERM	NAME	GENE
+13.1.3.6.1.1	amino acid metabolism.synthesis.aspartate family.misc.homoserine.aspartate kinase	LOC_OS01G70300
+13.1.3.6.1.1	amino acid metabolism.synthesis.aspartate family.misc.homoserine.aspartate kinase	LOC_OS03G63330
+13.1.3.6.1.1	amino acid metabolism.synthesis.aspartate family.misc.homoserine.aspartate kinase	LOC_OS07G20544
+13.1.3.6.1.2	amino acid metabolism.synthesis.aspartate family.misc.homoserine.aspartate semialdehyde dehydrogenase	LOC_OS03G55280
+13.1.3.6.1.3	amino acid metabolism.synthesis.aspartate family.misc.homoserine.homoserine dehydrogenase	LOC_OS11G03470
+13.1.3.6.1.3	amino acid metabolism.synthesis.aspartate family.misc.homoserine.homoserine dehydrogenase	LOC_OS12G03190
+13.1.3.6.1.4	amino acid metabolism.synthesis.aspartate family.misc.homoserine.homoserine kinase	LOC_OS02G58510
+16.5.1.1.1.2	secondary metabolism.sulfur-containing.glucosinolates.synthesis.aliphatic.methylthioalkylmalate synthase (MAM)	LOC_OS11G04670
+16.5.1.1.1.2	secondary metabolism.sulfur-containing.glucosinolates.synthesis.aliphatic.methylthioalkylmalate synthase (MAM)	LOC_OS12G04440
+16.5.1.1.1.4	secondary metabolism.sulfur-containing.glucosinolates.synthesis.aliphatic.methylthioalkylmalate isomerase small subunit (MAM-IS)	LOC_OS02G43830
+16.5.1.1.1.10	secondary metabolism.sulfur-containing.glucosinolates.synthesis.aliphatic.flavin-containing monooxygenase	LOC_OS01G27050
+16.5.1.1.1.10	secondary metabolism.sulfur-containing.glucosinolates.synthesis.aliphatic.flavin-containing monooxygenase	LOC_OS02G37010
+16.5.1.1.1.10	secondary metabolism.sulfur-containing.glucosinolates.synthesis.aliphatic.flavin-containing monooxygenase	LOC_OS06G23800
+16.5.1.1.1.10	secondary metabolism.sulfur-containing.glucosinolates.synthesis.aliphatic.flavin-containing monooxygenase	LOC_OS06G33720
+16.5.1.1.1.10	secondary metabolism.sulfur-containing.glucosinolates.synthesis.aliphatic.flavin-containing monooxygenase	LOC_OS07G02100
+16.5.1.1.1.10	secondary metabolism.sulfur-containing.glucosinolates.synthesis.aliphatic.flavin-containing monooxygenase	LOC_OS07G02120
+16.5.1.1.1.10	secondary metabolism.sulfur-containing.glucosinolates.synthesis.aliphatic.flavin-containing monooxygenase	LOC_OS07G02130
+16.5.1.1.1.10	secondary metabolism.sulfur-containing.glucosinolates.synthesis.aliphatic.flavin-containing monooxygenase	LOC_OS07G02140
+16.5.1.1.1.10	secondary metabolism.sulfur-containing.glucosinolates.synthesis.aliphatic.flavin-containing monooxygenase	LOC_OS10G40570
+16.5.1.1.1.10	secondary metabolism.sulfur-containing.glucosinolates.synthesis.aliphatic.flavin-containing monooxygenase	LOC_OS10G40610
+16.5.1.1.1.11	secondary metabolism.sulfur-containing.glucosinolates.synthesis.aliphatic.glucosinolate 2-oxoglutarate-dependent dioxygenase (AOP)	LOC_OS01G24980
+16.5.1.1.1.11	secondary metabolism.sulfur-containing.glucosinolates.synthesis.aliphatic.glucosinolate 2-oxoglutarate-dependent dioxygenase (AOP)	LOC_OS01G25010
+16.5.1.1.1.11	secondary metabolism.sulfur-containing.glucosinolates.synthesis.aliphatic.glucosinolate 2-oxoglutarate-dependent dioxygenase (AOP)	LOC_OS01G70930
+16.5.1.1.1.11	secondary metabolism.sulfur-containing.glucosinolates.synthesis.aliphatic.glucosinolate 2-oxoglutarate-dependent dioxygenase (AOP)	LOC_OS03G32470
+16.5.1.1.1.11	secondary metabolism.sulfur-containing.glucosinolates.synthesis.aliphatic.glucosinolate 2-oxoglutarate-dependent dioxygenase (AOP)	LOC_OS03G63900
+16.5.1.1.1.11	secondary metabolism.sulfur-containing.glucosinolates.synthesis.aliphatic.glucosinolate 2-oxoglutarate-dependent dioxygenase (AOP)	LOC_OS05G50090
+16.5.1.1.1.11	secondary metabolism.sulfur-containing.glucosinolates.synthesis.aliphatic.glucosinolate 2-oxoglutarate-dependent dioxygenase (AOP)	LOC_OS08G32160
+16.5.1.1.1.11	secondary metabolism.sulfur-containing.glucosinolates.synthesis.aliphatic.glucosinolate 2-oxoglutarate-dependent dioxygenase (AOP)	LOC_OS08G32170
+16.5.1.1.1.11	secondary metabolism.sulfur-containing.glucosinolates.synthesis.aliphatic.glucosinolate 2-oxoglutarate-dependent dioxygenase (AOP)	LOC_OS09G18390
+16.5.1.1.1.11	secondary metabolism.sulfur-containing.glucosinolates.synthesis.aliphatic.glucosinolate 2-oxoglutarate-dependent dioxygenase (AOP)	LOC_OS09G18450
+16.5.1.1.1.11	secondary metabolism.sulfur-containing.glucosinolates.synthesis.aliphatic.glucosinolate 2-oxoglutarate-dependent dioxygenase (AOP)	LOC_OS09G18470
+16.5.1.1.1.11	secondary metabolism.sulfur-containing.glucosinolates.synthesis.aliphatic.glucosinolate 2-oxoglutarate-dependent dioxygenase (AOP)	LOC_OS09G18520
+16.5.1.1.1.11	secondary metabolism.sulfur-containing.glucosinolates.synthesis.aliphatic.glucosinolate 2-oxoglutarate-dependent dioxygenase (AOP)	LOC_OS10G40880
+16.5.1.1.1.11	secondary metabolism.sulfur-containing.glucosinolates.synthesis.aliphatic.glucosinolate 2-oxoglutarate-dependent dioxygenase (AOP)	LOC_OS10G40900
+16.5.1.1.1.11	secondary metabolism.sulfur-containing.glucosinolates.synthesis.aliphatic.glucosinolate 2-oxoglutarate-dependent dioxygenase (AOP)	LOC_OS10G40934
+16.5.1.1.1.11	secondary metabolism.sulfur-containing.glucosinolates.synthesis.aliphatic.glucosinolate 2-oxoglutarate-dependent dioxygenase (AOP)	LOC_OS10G40960
+16.5.1.1.1.11	secondary metabolism.sulfur-containing.glucosinolates.synthesis.aliphatic.glucosinolate 2-oxoglutarate-dependent dioxygenase (AOP)	LOC_OS10G40990
+16.5.1.1.1.11	secondary metabolism.sulfur-containing.glucosinolates.synthesis.aliphatic.glucosinolate 2-oxoglutarate-dependent dioxygenase (AOP)	LOC_OS10G41020
+16.5.1.1.1.11	secondary metabolism.sulfur-containing.glucosinolates.synthesis.aliphatic.glucosinolate 2-oxoglutarate-dependent dioxygenase (AOP)	LOC_OS11G03510
+16.5.1.1.1.11	secondary metabolism.sulfur-containing.glucosinolates.synthesis.aliphatic.glucosinolate 2-oxoglutarate-dependent dioxygenase (AOP)	LOC_OS11G16450
+16.5.1.1.1.13	secondary metabolism.sulfur-containing.glucosinolates.synthesis.aliphatic.2-oxoglutarate-dependent dioxygenase	LOC_OS01G08570
+16.5.1.1.1.13	secondary metabolism.sulfur-containing.glucosinolates.synthesis.aliphatic.2-oxoglutarate-dependent dioxygenase	LOC_OS01G09300
+16.5.1.1.1.13	secondary metabolism.sulfur-containing.glucosinolates.synthesis.aliphatic.2-oxoglutarate-dependent dioxygenase	LOC_OS01G31770
+16.5.1.1.1.13	secondary metabolism.sulfur-containing.glucosinolates.synthesis.aliphatic.2-oxoglutarate-dependent dioxygenase	LOC_OS02G58070
+16.5.1.1.1.13	secondary metabolism.sulfur-containing.glucosinolates.synthesis.aliphatic.2-oxoglutarate-dependent dioxygenase	LOC_OS06G04660
+16.5.1.1.1.13	secondary metabolism.sulfur-containing.glucosinolates.synthesis.aliphatic.2-oxoglutarate-dependent dioxygenase	LOC_OS10G35470
+16.5.1.1.1.13	secondary metabolism.sulfur-containing.glucosinolates.synthesis.aliphatic.2-oxoglutarate-dependent dioxygenase	LOC_OS10G37880
+16.5.1.1.1.13	secondary metabolism.sulfur-containing.glucosinolates.synthesis.aliphatic.2-oxoglutarate-dependent dioxygenase	LOC_OS10G37899
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS02G24612
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS10G21234
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS10G38278
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS04G16824
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS08G15272
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS09G24416
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS10G21346
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS04G16738
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS04G16764
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS10G38214
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS03G34040
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS03G62630
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS02G24576
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS04G16712
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS04G16798
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS04G16856
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS04G16886
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS07G25002
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS08G15246
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS10G21372
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS12G34045
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS04G16832
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS05G22718
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS08G15278
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS03G55930
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS07G46440
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS03G10060
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS04G16838
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS05G22712
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS10G21332
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS12G34062
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS03G49710
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS04G16745
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS10G21244
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS10G38238
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS04G16728
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS12G34550
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS10G21196
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS06G39716
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS08G15308
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS10G21312
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS04G16772
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS04G16818
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS07G25024
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS08G15266
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS09G24412
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS10G21352
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS01G48690
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS05G09400
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS04G38750
+29.2.1.1.1.1	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.30S subunit.S7	LOC_OS03G63950
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS05G32220
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS06G35470
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS04G16775
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS07G25022
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS08G15264
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS09G24408
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS01G14830
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS02G04460
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS03G15870
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS03G03360
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS03G24020
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS03G54040
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS02G57670
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS03G17580
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS05G03030
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS03G03020
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS10G32870
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS01G47330
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS05G49320
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS01G54540
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS01G57956
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS04G16828
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS05G22722
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS08G15276
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS10G21342
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS12G10610
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS12G42180
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS03G12020
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS01G57958
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS04G16826
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS05G22724
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS09G19954
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS10G21344
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS12G34056
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS12G34128
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS03G60100
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS03G61260
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS02G11030
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS02G32400
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS02G43600
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS08G15306
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS10G21314
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS02G15900
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS05G48410
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS01G13660
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS01G42980
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS01G51670
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS02G12480
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS04G16822
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS06G38210
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS08G15268
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS09G19952
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS09G24414
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS04G16782
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS04G16812
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS07G25014
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS08G15258
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS09G24402
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS10G21358
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS06G46930
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS11G04370
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS12G04160
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS01G69950
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS04G25540
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS08G31219
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS08G31228
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS05G01110
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS02G51790
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS01G44210
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS06G39718
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS08G15312
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS10G21308
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS01G59060
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS05G32670
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS03G59720
+29.2.1.1.1.2	protein.synthesis.ribosomal protein.prokaryotic.chloroplast.50S subunit.L22	LOC_OS11G34940
+29.2.1.1.2.1	protein.synthesis.ribosomal protein.prokaryotic.mitochondrion.30S subunit.S7	LOC_OS12G34054
+29.2.1.1.2.1	protein.synthesis.ribosomal protein.prokaryotic.mitochondrion.30S subunit.S7	LOC_OS12G34124
+29.2.1.1.2.1	protein.synthesis.ribosomal protein.prokaryotic.mitochondrion.30S subunit.S7	LOC_OS02G24576
+29.2.1.1.2.1	protein.synthesis.ribosomal protein.prokaryotic.mitochondrion.30S subunit.S7	LOC_OS04G16712
+29.2.1.1.2.1	protein.synthesis.ribosomal protein.prokaryotic.mitochondrion.30S subunit.S7	LOC_OS04G16798
+29.2.1.1.2.1	protein.synthesis.ribosomal protein.prokaryotic.mitochondrion.30S subunit.S7	LOC_OS04G16856
+29.2.1.1.2.1	protein.synthesis.ribosomal protein.prokaryotic.mitochondrion.30S subunit.S7	LOC_OS04G16886
+29.2.1.1.2.1	protein.synthesis.ribosomal protein.prokaryotic.mitochondrion.30S subunit.S7	LOC_OS07G25002
+29.2.1.1.2.1	protein.synthesis.ribosomal protein.prokaryotic.mitochondrion.30S subunit.S7	LOC_OS08G15246
+29.2.1.1.2.1	protein.synthesis.ribosomal protein.prokaryotic.mitochondrion.30S subunit.S7	LOC_OS10G21372
+29.2.1.1.2.1	protein.synthesis.ribosomal protein.prokaryotic.mitochondrion.30S subunit.S7	LOC_OS12G34045
+29.2.1.1.2.1	protein.synthesis.ribosomal protein.prokaryotic.mitochondrion.30S subunit.S7	LOC_OS06G34780
+29.2.1.1.2.1	protein.synthesis.ribosomal protein.prokaryotic.mitochondrion.30S subunit.S7	LOC_OS12G33240
+29.2.1.1.2.1	protein.synthesis.ribosomal protein.prokaryotic.mitochondrion.30S subunit.S7	LOC_OS01G42640
+29.2.1.1.2.1	protein.synthesis.ribosomal protein.prokaryotic.mitochondrion.30S subunit.S7	LOC_OS03G26860
+29.2.1.1.2.1	protein.synthesis.ribosomal protein.prokaryotic.mitochondrion.30S subunit.S7	LOC_OS05G05560
+29.2.1.1.2.1	protein.synthesis.ribosomal protein.prokaryotic.mitochondrion.30S subunit.S7	LOC_OS07G10300
+29.2.1.1.2.1	protein.synthesis.ribosomal protein.prokaryotic.mitochondrion.30S subunit.S7	LOC_OS09G35900
+29.2.1.1.2.2	protein.synthesis.ribosomal protein.prokaryotic.mitochondrion.50S subunit.L29	LOC_OS06G03790
+29.2.1.1.2.2	protein.synthesis.ribosomal protein.prokaryotic.mitochondrion.50S subunit.L29	LOC_OS12G14080
+29.2.1.1.2.51	protein.synthesis.ribosomal protein.prokaryotic.mitochondrion.L51/S25/CI-B8	LOC_OS03G10930
+29.2.1.1.3.1	protein.synthesis.ribosomal protein.prokaryotic.unknown organellar.30S subunit.S1	LOC_OS01G40640
+29.2.1.1.3.1	protein.synthesis.ribosomal protein.prokaryotic.unknown organellar.30S subunit.S1	LOC_OS03G20100
+29.2.1.1.3.1	protein.synthesis.ribosomal protein.prokaryotic.unknown organellar.30S subunit.S1	LOC_OS05G45920
+29.2.1.1.3.1	protein.synthesis.ribosomal protein.prokaryotic.unknown organellar.30S subunit.S1	LOC_OS02G01230
+29.2.1.1.3.1	protein.synthesis.ribosomal protein.prokaryotic.unknown organellar.30S subunit.S1	LOC_OS01G12090
+29.2.1.1.3.1	protein.synthesis.ribosomal protein.prokaryotic.unknown organellar.30S subunit.S1	LOC_OS12G37610
+29.2.1.1.3.1	protein.synthesis.ribosomal protein.prokaryotic.unknown organellar.30S subunit.S1	LOC_OS02G55940
+29.2.1.1.3.1	protein.synthesis.ribosomal protein.prokaryotic.unknown organellar.30S subunit.S1	LOC_OS06G07896
+29.2.1.1.3.1	protein.synthesis.ribosomal protein.prokaryotic.unknown organellar.30S subunit.S1	LOC_OS08G40610
+29.2.1.1.3.1	protein.synthesis.ribosomal protein.prokaryotic.unknown organellar.30S subunit.S1	LOC_OS09G32274
+29.2.1.1.3.1	protein.synthesis.ribosomal protein.prokaryotic.unknown organellar.30S subunit.S1	LOC_OS10G35690
+29.2.1.1.3.2	protein.synthesis.ribosomal protein.prokaryotic.unknown organellar.50S subunit	LOC_OS01G41030
+29.2.1.1.3.2	protein.synthesis.ribosomal protein.prokaryotic.unknown organellar.50S subunit	LOC_OS03G41612
+29.2.1.1.3.2	protein.synthesis.ribosomal protein.prokaryotic.unknown organellar.50S subunit	LOC_OS05G18750
+29.2.1.1.3.2	protein.synthesis.ribosomal protein.prokaryotic.unknown organellar.50S subunit	LOC_OS11G37510
+29.2.1.1.3.2	protein.synthesis.ribosomal protein.prokaryotic.unknown organellar.50S subunit	LOC_OS12G30490
+29.2.1.1.3.2	protein.synthesis.ribosomal protein.prokaryotic.unknown organellar.50S subunit	LOC_OS05G45270
+29.2.1.1.3.2	protein.synthesis.ribosomal protein.prokaryotic.unknown organellar.50S subunit	LOC_OS08G21840
+29.2.1.1.3.2	protein.synthesis.ribosomal protein.prokaryotic.unknown organellar.50S subunit	LOC_OS01G62210
+29.2.1.1.3.2	protein.synthesis.ribosomal protein.prokaryotic.unknown organellar.50S subunit	LOC_OS05G38580
+29.2.1.1.3.2	protein.synthesis.ribosomal protein.prokaryotic.unknown organellar.50S subunit	LOC_OS01G15290
+29.2.1.1.3.2	protein.synthesis.ribosomal protein.prokaryotic.unknown organellar.50S subunit	LOC_OS02G46440
+29.2.1.1.3.2	protein.synthesis.ribosomal protein.prokaryotic.unknown organellar.50S subunit	LOC_OS03G48840
+29.2.1.1.3.2	protein.synthesis.ribosomal protein.prokaryotic.unknown organellar.50S subunit	LOC_OS06G30870
+29.2.1.1.3.2	protein.synthesis.ribosomal protein.prokaryotic.unknown organellar.50S subunit	LOC_OS01G53280
+29.2.1.1.3.2	protein.synthesis.ribosomal protein.prokaryotic.unknown organellar.50S subunit	LOC_OS05G45220
+29.2.1.1.3.2	protein.synthesis.ribosomal protein.prokaryotic.unknown organellar.50S subunit	LOC_OS07G36090
+29.2.1.1.3.2	protein.synthesis.ribosomal protein.prokaryotic.unknown organellar.50S subunit	LOC_OS06G23210
+29.2.1.1.3.2	protein.synthesis.ribosomal protein.prokaryotic.unknown organellar.50S subunit	LOC_OS08G01859
+29.2.1.1.3.2	protein.synthesis.ribosomal protein.prokaryotic.unknown organellar.50S subunit	LOC_OS03G07290
+29.2.1.1.3.2	protein.synthesis.ribosomal protein.prokaryotic.unknown organellar.50S subunit	LOC_OS10G26690
+29.2.1.1.3.2	protein.synthesis.ribosomal protein.prokaryotic.unknown organellar.50S subunit	LOC_OS05G37884
+29.2.1.1.3.2	protein.synthesis.ribosomal protein.prokaryotic.unknown organellar.50S subunit	LOC_OS01G39010
+29.2.1.1.3.2	protein.synthesis.ribosomal protein.prokaryotic.unknown organellar.50S subunit	LOC_OS06G43900
+29.2.1.1.3.2	protein.synthesis.ribosomal protein.prokaryotic.unknown organellar.50S subunit	LOC_OS10G42860
+29.2.1.1.3.2	protein.synthesis.ribosomal protein.prokaryotic.unknown organellar.50S subunit	LOC_OS09G37740
+29.2.1.1.3.2	protein.synthesis.ribosomal protein.prokaryotic.unknown organellar.50S subunit	LOC_OS08G33540
+29.2.1.2.1.2	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S2	LOC_OS03G59310
+29.2.1.2.1.2	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S2	LOC_OS07G10660
+29.2.1.2.1.2	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S2	LOC_OS07G23800
+29.2.1.2.1.3	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S3	LOC_OS03G38000
+29.2.1.2.1.3	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S3	LOC_OS07G41750
+29.2.1.2.1.4	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S4	LOC_OS01G25610
+29.2.1.2.1.4	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S4	LOC_OS02G01560
+29.2.1.2.1.4	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S4	LOC_OS05G30530
+29.2.1.2.1.5	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S5	LOC_OS01G01060
+29.2.1.2.1.5	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S5	LOC_OS11G29190
+29.2.1.2.1.6	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S6	LOC_OS03G27260
+29.2.1.2.1.6	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S6	LOC_OS07G42950
+29.2.1.2.1.7	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S7	LOC_OS02G21900
+29.2.1.2.1.7	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S7	LOC_OS03G18570
+29.2.1.2.1.7	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S7	LOC_OS03G18580
+29.2.1.2.1.7	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S7	LOC_OS05G27940
+29.2.1.2.1.8	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S8	LOC_OS02G28810
+29.2.1.2.1.8	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S8	LOC_OS04G28180
+29.2.1.2.1.8	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S8	LOC_OS07G47580
+29.2.1.2.1.9	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S9	LOC_OS03G05980
+29.2.1.2.1.9	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S9	LOC_OS03G26229
+29.2.1.2.1.9	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S9	LOC_OS07G43510
+29.2.1.2.1.9	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S9	LOC_OS11G38959
+29.2.1.2.1.10	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S10	LOC_OS01G73160
+29.2.1.2.1.10	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S10	LOC_OS02G34460
+29.2.1.2.1.10	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S10	LOC_OS04G35090
+29.2.1.2.1.11	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S11	LOC_OS04G42380
+29.2.1.2.1.11	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S11	LOC_OS04G52361
+29.2.1.2.1.11	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S11	LOC_OS08G10608
+29.2.1.2.1.12	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S12	LOC_OS07G05580
+29.2.1.2.1.12	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S12	LOC_OS07G12650
+29.2.1.2.1.13	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S13	LOC_OS07G38540
+29.2.1.2.1.13	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S13	LOC_OS08G02400
+29.2.1.2.1.13	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S13	LOC_OS08G02410
+29.2.1.2.1.14	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S14	LOC_OS02G06700
+29.2.1.2.1.14	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S14	LOC_OS02G33140
+29.2.1.2.1.15	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S15	LOC_OS03G58430
+29.2.1.2.1.15	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S15	LOC_OS07G08660
+29.2.1.2.1.16	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S16	LOC_OS11G03400
+29.2.1.2.1.16	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S16	LOC_OS12G03090
+29.2.1.2.1.17	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S17	LOC_OS03G01900
+29.2.1.2.1.17	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S17	LOC_OS08G27090
+29.2.1.2.1.17	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S17	LOC_OS10G27190
+29.2.1.2.1.18	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S18	LOC_OS03G58050
+29.2.1.2.1.18	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S18	LOC_OS07G07709
+29.2.1.2.1.18	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S18	LOC_OS07G07719
+29.2.1.2.1.18	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S18	LOC_OS07G07770
+29.2.1.2.1.19	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S19	LOC_OS03G31090
+29.2.1.2.1.20	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S20	LOC_OS03G14530
+29.2.1.2.1.20	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S20	LOC_OS06G04290
+29.2.1.2.1.20	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S20	LOC_OS10G08930
+29.2.1.2.1.21	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S21	LOC_OS02G09590
+29.2.1.2.1.21	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S21	LOC_OS03G22460
+29.2.1.2.1.21	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S21	LOC_OS03G46490
+29.2.1.2.1.23	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S23	LOC_OS01G61814
+29.2.1.2.1.23	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S23	LOC_OS03G60400
+29.2.1.2.1.23	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S23	LOC_OS10G20990
+29.2.1.2.1.24	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S24	LOC_OS01G52490
+29.2.1.2.1.24	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S24	LOC_OS02G13530
+29.2.1.2.1.24	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S24	LOC_OS06G36160
+29.2.1.2.1.25	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S25	LOC_OS08G44480
+29.2.1.2.1.25	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S25	LOC_OS09G39540
+29.2.1.2.1.25	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S25	LOC_OS11G05562
+29.2.1.2.1.26	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S26	LOC_OS01G60790
+29.2.1.2.1.26	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S26	LOC_OS05G39960
+29.2.1.2.1.27	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S27	LOC_OS02G27769
+29.2.1.2.1.27	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S27	LOC_OS04G27860
+29.2.1.2.1.28	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S28	LOC_OS10G27174
+29.2.1.2.1.29	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S29	LOC_OS03G56241
+29.2.1.2.1.29	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S29	LOC_OS11G41610
+29.2.1.2.1.29	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S29	LOC_OS12G32380
+29.2.1.2.1.30	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S30	LOC_OS02G56014
+29.2.1.2.1.30	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S30	LOC_OS06G07560
+29.2.1.2.1.30	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S30	LOC_OS06G07580
+29.2.1.2.1.31	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.SA	LOC_OS03G08440
+29.2.1.2.1.31	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.SA	LOC_OS03G28410
+29.2.1.2.1.31	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.SA	LOC_OS07G42450
+29.2.1.2.1.53	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S3A	LOC_OS02G18550
+29.2.1.2.1.53	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S3A	LOC_OS03G10340
+29.2.1.2.1.53	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S3A	LOC_OS12G21798
+29.2.1.2.1.515	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S15A	LOC_OS02G15610
+29.2.1.2.1.515	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S15A	LOC_OS02G27760
+29.2.1.2.1.515	protein.synthesis.ribosomal protein.eukaryotic.40S subunit.S15A	LOC_OS07G10720
+29.2.1.2.2.1	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L1	LOC_OS05G48422
+29.2.1.2.2.3	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L3	LOC_OS11G06750
+29.2.1.2.2.3	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L3	LOC_OS12G07010
+29.2.1.2.2.5	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L5	LOC_OS01G67134
+29.2.1.2.2.6	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L6	LOC_OS02G37862
+29.2.1.2.2.6	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L6	LOC_OS03G51510
+29.2.1.2.2.6	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L6	LOC_OS04G39700
+29.2.1.2.2.7	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L7	LOC_OS04G51630
+29.2.1.2.2.7	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L7	LOC_OS08G13690
+29.2.1.2.2.7	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L7	LOC_OS08G42920
+29.2.1.2.2.7	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L7	LOC_OS11G19260
+29.2.1.2.2.8	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L8	LOC_OS12G38000
+29.2.1.2.2.9	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L9	LOC_OS02G01332
+29.2.1.2.2.9	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L9	LOC_OS09G31180
+29.2.1.2.2.10	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L10	LOC_OS05G07700
+29.2.1.2.2.10	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L10	LOC_OS11G11390
+29.2.1.2.2.12	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L12	LOC_OS02G47140
+29.2.1.2.2.12	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L12	LOC_OS04G50990
+29.2.1.2.2.13	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L13	LOC_OS01G67200
+29.2.1.2.2.13	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L13	LOC_OS03G37970
+29.2.1.2.2.13	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L13	LOC_OS05G15360
+29.2.1.2.2.13	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L13	LOC_OS05G15370
+29.2.1.2.2.13	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L13	LOC_OS06G02510
+29.2.1.2.2.13	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L13	LOC_OS08G06474
+29.2.1.2.2.13	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L13	LOC_OS08G06560
+29.2.1.2.2.14	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L14	LOC_OS02G40880
+29.2.1.2.2.15	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L15	LOC_OS03G40180
+29.2.1.2.2.15	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L15	LOC_OS05G19370
+29.2.1.2.2.17	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L17	LOC_OS08G41810
+29.2.1.2.2.17	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L17	LOC_OS09G08430
+29.2.1.2.2.18	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L18	LOC_OS03G22180
+29.2.1.2.2.18	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L18	LOC_OS05G06310
+29.2.1.2.2.18	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L18	LOC_OS07G47780
+29.2.1.2.2.19	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L19	LOC_OS03G21940
+29.2.1.2.2.19	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L19	LOC_OS03G38260
+29.2.1.2.2.21	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L21	LOC_OS03G04750
+29.2.1.2.2.21	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L21	LOC_OS10G32820
+29.2.1.2.2.22	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L22	LOC_OS03G22340
+29.2.1.2.2.22	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L22	LOC_OS07G47710
+29.2.1.2.2.23	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L23	LOC_OS02G56960
+29.2.1.2.2.23	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L23	LOC_OS03G04590
+29.2.1.2.2.23	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L23	LOC_OS10G32920
+29.2.1.2.2.24	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L24	LOC_OS01G33050
+29.2.1.2.2.24	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L24	LOC_OS01G59990
+29.2.1.2.2.24	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L24	LOC_OS05G40820
+29.2.1.2.2.24	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L24	LOC_OS07G12250
+29.2.1.2.2.24	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L24	LOC_OS07G19190
+29.2.1.2.2.26	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L26	LOC_OS01G04730
+29.2.1.2.2.26	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L26	LOC_OS11G05370
+29.2.1.2.2.26	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L26	LOC_OS12G05430
+29.2.1.2.2.27	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L27	LOC_OS02G18380
+29.2.1.2.2.27	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L27	LOC_OS10G41470
+29.2.1.2.2.28	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L28	LOC_OS01G51020
+29.2.1.2.2.28	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L28	LOC_OS02G57540
+29.2.1.2.2.28	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L28	LOC_OS05G46430
+29.2.1.2.2.29	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L29	LOC_OS01G19840
+29.2.1.2.2.29	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L29	LOC_OS05G28750
+29.2.1.2.2.30	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L30	LOC_OS01G16890
+29.2.1.2.2.30	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L30	LOC_OS01G59730
+29.2.1.2.2.30	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L30	LOC_OS05G41110
+29.2.1.2.2.31	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L31	LOC_OS02G48660
+29.2.1.2.2.31	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L31	LOC_OS06G21480
+29.2.1.2.2.31	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L31	LOC_OS08G39500
+29.2.1.2.2.32	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L32	LOC_OS08G41300
+29.2.1.2.2.32	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L32	LOC_OS09G32500
+29.2.1.2.2.32	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L32	LOC_OS09G32520
+29.2.1.2.2.32	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L32	LOC_OS09G32532
+29.2.1.2.2.34	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L34	LOC_OS01G03870
+29.2.1.2.2.34	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L34	LOC_OS01G59950
+29.2.1.2.2.34	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L34	LOC_OS05G32670
+29.2.1.2.2.34	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L34	LOC_OS05G40950
+29.2.1.2.2.34	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L34	LOC_OS08G06040
+29.2.1.2.2.34	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L34	LOC_OS08G33920
+29.2.1.2.2.34	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L34	LOC_OS08G40820
+29.2.1.2.2.34	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L34	LOC_OS09G24690
+29.2.1.2.2.34	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L34	LOC_OS09G24700
+29.2.1.2.2.35	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L35	LOC_OS02G30050
+29.2.1.2.2.36	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L36	LOC_OS01G62350
+29.2.1.2.2.36	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L36	LOC_OS05G38520
+29.2.1.2.2.37	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L37	LOC_OS02G02130
+29.2.1.2.2.37	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L37	LOC_OS02G56990
+29.2.1.2.2.37	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L37	LOC_OS08G03450
+29.2.1.2.2.38	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L38	LOC_OS11G24610
+29.2.1.2.2.39	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L39	LOC_OS02G55370
+29.2.1.2.2.39	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L39	LOC_OS06G08320
+29.2.1.2.2.57	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L7A	LOC_OS01G70010
+29.2.1.2.2.57	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L7A	LOC_OS07G44230
+29.2.1.2.2.57	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L7A	LOC_OS08G23710
+29.2.1.2.2.57	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L7A	LOC_OS09G32976
+29.2.1.2.2.80	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.P0	LOC_OS08G03640
+29.2.1.2.2.80	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.P0	LOC_OS11G01420
+29.2.1.2.2.80	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.P0	LOC_OS11G04070
+29.2.1.2.2.80	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.P0	LOC_OS12G01430
+29.2.1.2.2.80	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.P0	LOC_OS12G03880
+29.2.1.2.2.81	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.P1	LOC_OS08G02340
+29.2.1.2.2.82	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.P2	LOC_OS01G09510
+29.2.1.2.2.82	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.P2	LOC_OS02G32760
+29.2.1.2.2.82	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.P2	LOC_OS05G37330
+29.2.1.2.2.82	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.P2	LOC_OS08G15180
+29.2.1.2.2.83	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.P3	LOC_OS01G13080
+29.2.1.2.2.83	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.P3	LOC_OS06G48780
+29.2.1.2.2.99	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.unknown	LOC_OS02G40490
+29.2.1.2.2.141	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L4/L1	LOC_OS03G58204
+29.2.1.2.2.141	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L4/L1	LOC_OS07G08330
+29.2.1.2.2.513	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L13A	LOC_OS03G54860
+29.2.1.2.2.513	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L13A	LOC_OS03G54890
+29.2.1.2.2.513	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L13A	LOC_OS07G01870
+29.2.1.2.2.518	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L18A	LOC_OS01G47660
+29.2.1.2.2.518	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L18A	LOC_OS01G54870
+29.2.1.2.2.518	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L18A	LOC_OS05G49030
+29.2.1.2.2.523	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L23A	LOC_OS01G24690
+29.2.1.2.2.523	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L23A	LOC_OS04G42270
+29.2.1.2.2.527	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L27A	LOC_OS02G07890
+29.2.1.2.2.527	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L27A	LOC_OS03G29460
+29.2.1.2.2.527	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L27A	LOC_OS07G42170
+29.2.1.2.2.535	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L35A	LOC_OS02G54470
+29.2.1.2.2.535	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L35A	LOC_OS05G48220
+29.2.1.2.2.535	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L35A	LOC_OS05G48310
+29.2.1.2.2.536	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L36A	LOC_OS07G26740
+29.2.1.2.2.536	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L36A	LOC_OS07G33860
+29.2.1.2.2.536	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L36A	LOC_OS07G33898
+29.2.1.2.2.536	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L36A	LOC_OS07G33915
+29.2.1.2.2.536	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L36A	LOC_OS07G33997
+29.2.1.2.2.537	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L37A	LOC_OS01G48770
+29.2.1.2.2.537	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L37A	LOC_OS05G48320
+29.2.1.2.2.1730	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L7/L30/S12	LOC_OS02G49610
+29.2.1.2.2.1730	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L7/L30/S12	LOC_OS03G13800
+29.2.1.2.2.1730	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L7/L30/S12	LOC_OS06G16290
+29.2.1.2.2.1730	protein.synthesis.ribosomal protein.eukaryotic.60S subunit.L7/L30/S12	LOC_OS10G03540
+29.2.1.99.1.4	protein.synthesis.ribosomal protein.unknown.small subunit.S4	LOC_OS04G56670
+29.2.1.99.2.18	protein.synthesis.ribosomal protein.unknown.large subunit.L18	LOC_OS03G07340
+29.2.1.99.2.23	protein.synthesis.ribosomal protein.unknown.large subunit.L23	LOC_OS07G23244
+29.2.1.99.2.1185	protein.synthesis.ribosomal protein.unknown.large subunit.L18/L5	LOC_OS10G34320
+29.2.1.99.2.1185	protein.synthesis.ribosomal protein.unknown.large subunit.L18/L5	LOC_OS10G41050
+29.5.11.4.3.1	protein.degradation.ubiquitin.E3.SCF.SKP	LOC_OS02G01160
+29.5.11.4.3.1	protein.degradation.ubiquitin.E3.SCF.SKP	LOC_OS02G13180
+29.5.11.4.3.1	protein.degradation.ubiquitin.E3.SCF.SKP	LOC_OS03G01660
+29.5.11.4.3.1	protein.degradation.ubiquitin.E3.SCF.SKP	LOC_OS06G02350
+29.5.11.4.3.1	protein.degradation.ubiquitin.E3.SCF.SKP	LOC_OS06G02360
+29.5.11.4.3.1	protein.degradation.ubiquitin.E3.SCF.SKP	LOC_OS07G05150
+29.5.11.4.3.1	protein.degradation.ubiquitin.E3.SCF.SKP	LOC_OS07G05160
+29.5.11.4.3.1	protein.degradation.ubiquitin.E3.SCF.SKP	LOC_OS07G05180
+29.5.11.4.3.1	protein.degradation.ubiquitin.E3.SCF.SKP	LOC_OS07G22680
+29.5.11.4.3.1	protein.degradation.ubiquitin.E3.SCF.SKP	LOC_OS07G43180
+29.5.11.4.3.1	protein.degradation.ubiquitin.E3.SCF.SKP	LOC_OS07G43220
+29.5.11.4.3.1	protein.degradation.ubiquitin.E3.SCF.SKP	LOC_OS07G43240
+29.5.11.4.3.1	protein.degradation.ubiquitin.E3.SCF.SKP	LOC_OS07G43250
+29.5.11.4.3.1	protein.degradation.ubiquitin.E3.SCF.SKP	LOC_OS07G43260
+29.5.11.4.3.1	protein.degradation.ubiquitin.E3.SCF.SKP	LOC_OS07G43270
+29.5.11.4.3.1	protein.degradation.ubiquitin.E3.SCF.SKP	LOC_OS08G28780
+29.5.11.4.3.1	protein.degradation.ubiquitin.E3.SCF.SKP	LOC_OS08G28800
+29.5.11.4.3.1	protein.degradation.ubiquitin.E3.SCF.SKP	LOC_OS08G28820
+29.5.11.4.3.1	protein.degradation.ubiquitin.E3.SCF.SKP	LOC_OS09G10020
+29.5.11.4.3.1	protein.degradation.ubiquitin.E3.SCF.SKP	LOC_OS09G10200
+29.5.11.4.3.1	protein.degradation.ubiquitin.E3.SCF.SKP	LOC_OS09G10230
+29.5.11.4.3.1	protein.degradation.ubiquitin.E3.SCF.SKP	LOC_OS09G10260
+29.5.11.4.3.1	protein.degradation.ubiquitin.E3.SCF.SKP	LOC_OS09G10270
+29.5.11.4.3.1	protein.degradation.ubiquitin.E3.SCF.SKP	LOC_OS09G10300
+29.5.11.4.3.1	protein.degradation.ubiquitin.E3.SCF.SKP	LOC_OS09G36830
+29.5.11.4.3.1	protein.degradation.ubiquitin.E3.SCF.SKP	LOC_OS10G30200
+29.5.11.4.3.1	protein.degradation.ubiquitin.E3.SCF.SKP	LOC_OS11G26910
+29.5.11.4.3.1	protein.degradation.ubiquitin.E3.SCF.SKP	LOC_OS11G48030
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS01G09740
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS01G12310
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS01G13810
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS01G13860
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS01G13870
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS01G14170
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS01G14180
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS01G14220
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS01G14280
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS01G14310
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS01G14320
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS01G14340
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS01G16700
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS01G17390
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS01G19280
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS01G33650
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS01G36940
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS01G39670
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS01G40240
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS01G40350
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS01G40400
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS01G45020
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS01G47050
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS01G47130
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS01G48250
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS01G48370
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS01G50840
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS01G55430
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS01G56390
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS01G56710
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS01G56740
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS01G56750
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS01G57920
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS01G58670
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS01G59180
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS01G59690
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS01G59900
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS01G59910
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS01G63420
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS01G64030
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS01G64700
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS01G65920
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS01G69940
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS01G73750
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS02G02350
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS02G05700
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS02G09580
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS02G10700
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS02G10850
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS02G11790
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS02G13190
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS02G13220
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS02G13260
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS02G15950
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS02G17990
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS02G21110
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS02G21220
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS02G21230
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS02G21240
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS02G21260
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS02G21310
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS02G21330
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS02G22760
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS02G26670
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS02G27400
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS02G28590
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS02G30210
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS02G33240
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS02G33400
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS02G35530
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS02G36520
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS02G41910
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS02G41930
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS02G44104
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS02G47640
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS02G51350
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS02G52130
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS02G52580
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS02G54330
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS02G55540
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS02G55550
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS03G02090
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS03G02560
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS03G04270
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS03G07160
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS03G07530
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS03G10040
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS03G12940
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS03G15880
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS03G19660
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS03G20500
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS03G21600
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS03G22655
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS03G22800
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS03G25080
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS03G25120
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS03G28130
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS03G30160
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS03G30920
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS03G33750
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS03G42740
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS03G43390
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS03G45910
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS03G47920
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS03G49250
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS03G53440
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS03G56500
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS03G64360
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS04G12990
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS04G13010
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS04G13040
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS04G13160
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS04G21480
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS04G30180
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS04G30200
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS04G30210
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS04G30230
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS04G30320
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS04G31120
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS04G33820
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS04G35190
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS04G35930
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS04G35940
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS04G35970
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS04G35990
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS04G36000
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS04G37590
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS04G39070
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS04G39080
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS04G40030
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS04G40910
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS04G42670
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS04G52830
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS04G52870
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS04G59010
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS04G59130
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS05G04570
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS05G16000
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS05G16100
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS05G16110
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS05G16140
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS05G16230
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS05G16240
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS05G18280
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS05G18660
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS05G23890
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS05G24570
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS05G30190
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS05G35110
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS05G36190
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS05G37690
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS05G39120
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS05G39150
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS05G39160
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS05G39170
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS05G39180
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS05G39190
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS05G39200
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS05G39210
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS05G40430
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS05G40450
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS05G40510
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS05G40520
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS05G40550
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS05G40570
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS05G40580
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS05G40590
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS05G40610
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS05G40620
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS05G40920
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS05G41130
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS05G43490
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS05G43850
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS05G45040
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS05G46050
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS05G46060
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS05G46150
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS05G46160
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS05G46170
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS05G46180
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS05G46190
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS05G48670
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS05G49500
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS05G49510
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS05G50020
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS06G06050
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS06G06610
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS06G07000
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS06G07380
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS06G07460
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS06G11630
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS06G19670
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS06G20310
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS06G29740
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS06G35740
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS06G36220
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS06G39370
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS06G40360
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS06G44500
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS06G45460
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS06G47100
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS06G47890
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS06G49530
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS06G49750
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS07G02760
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS07G05230
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS07G05240
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS07G05880
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS07G16420
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS07G16800
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS07G36520
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS07G36530
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS07G37400
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS07G42590
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS07G44690
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS07G45970
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS07G46555
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS07G47110
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS07G47650
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS07G48940
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G01290
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G01430
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G05460
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G05470
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G09220
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G09380
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G09390
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G09410
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G09420
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G09450
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G09460
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G09470
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G09480
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G09590
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G09600
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G09640
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G09650
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G09670
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G09700
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G09710
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G09715
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G09720
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G09730
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G09740
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G09750
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G09760
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G09780
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G09790
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G09910
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G09920
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G13360
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G13900
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G16840
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G16860
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G18000
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G24830
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G28940
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G28960
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G29400
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G33140
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G34820
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G34860
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G34890
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G35870
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G35880
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G35900
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G35960
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G36000
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G36010
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G36570
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G39060
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS08G43530
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS09G02380
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS09G02530
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS09G12150
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS09G20610
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS09G27090
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS09G27520
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS09G27570
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS09G27660
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS09G28120
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS09G37570
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS09G38300
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS10G03620
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS10G03660
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS10G03690
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS10G03730
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS10G03740
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS10G03750
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS10G03760
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS10G03780
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS10G03850
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS10G03870
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS10G03900
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS10G03910
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS10G03930
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS10G05800
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS10G21930
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS10G24900
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS10G25680
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS10G26990
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS10G30280
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS10G35920
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS10G41650
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS10G41829
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS10G41838
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS11G01780
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS11G03520
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS11G04040
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS11G04330
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS11G05660
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS11G06420
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS11G07970
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS11G08830
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS11G09360
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS11G09370
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS11G09375
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS11G09395
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS11G09418
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS11G09460
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS11G09474
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS11G09478
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS11G09510
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS11G09580
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS11G09590
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS11G09600
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS11G09630
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS11G09640
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS11G09670
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS11G09680
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS11G09690
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS11G09960
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS11G09970
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS11G10160
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS11G10180
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS11G10200
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS11G10230
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS11G10240
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS11G10250
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS11G10300
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS11G10330
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS11G10340
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS11G10370
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS11G10400
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS11G12480
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS11G14140
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS11G15620
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS11G16280
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS11G16330
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS11G16390
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS11G34150
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS11G34460
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS11G38980
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS11G41860
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS11G42160
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS11G42930
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS12G01760
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS12G01970
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS12G04130
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS12G06030
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS12G06090
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS12G06550
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS12G06630
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS12G06740
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS12G19890
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS12G23460
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS12G23670
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS12G32630
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS12G33210
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS12G33220
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS12G33230
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS12G34220
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS12G36000
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS12G36670
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS12G38090
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS12G40860
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS12G42340
+29.5.11.4.3.2	protein.degradation.ubiquitin.E3.SCF.FBOX	LOC_OS12G43580
+29.5.11.4.3.3	protein.degradation.ubiquitin.E3.SCF.cullin	LOC_OS01G27150
+29.5.11.4.3.3	protein.degradation.ubiquitin.E3.SCF.cullin	LOC_OS01G27160
+29.5.11.4.3.3	protein.degradation.ubiquitin.E3.SCF.cullin	LOC_OS01G50980
+29.5.11.4.3.3	protein.degradation.ubiquitin.E3.SCF.cullin	LOC_OS01G55270
+29.5.11.4.3.3	protein.degradation.ubiquitin.E3.SCF.cullin	LOC_OS01G70920
+29.5.11.4.3.3	protein.degradation.ubiquitin.E3.SCF.cullin	LOC_OS02G07120
+29.5.11.4.3.3	protein.degradation.ubiquitin.E3.SCF.cullin	LOC_OS02G07340
+29.5.11.4.3.3	protein.degradation.ubiquitin.E3.SCF.cullin	LOC_OS03G57290
+29.5.11.4.3.3	protein.degradation.ubiquitin.E3.SCF.cullin	LOC_OS05G05700
+29.5.11.4.3.3	protein.degradation.ubiquitin.E3.SCF.cullin	LOC_OS05G10580
+29.5.11.4.3.3	protein.degradation.ubiquitin.E3.SCF.cullin	LOC_OS11G01872
+29.5.11.4.3.3	protein.degradation.ubiquitin.E3.SCF.cullin	LOC_OS12G01922
+29.5.11.4.3.3	protein.degradation.ubiquitin.E3.SCF.cullin	LOC_OS12G13360
+29.5.11.4.5.1	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.Cullin3	LOC_OS02G51180
+29.5.11.4.5.1	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.Cullin3	LOC_OS04G55000
+29.5.11.4.5.1	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.Cullin3	LOC_OS04G55030
+29.5.11.4.5.1	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.Cullin3	LOC_OS08G07400
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS01G66890
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS01G68020
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS02G20590
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS02G20600
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS02G20620
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS02G20690
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS02G20720
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS02G38320
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS02G52316
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS03G48120
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS03G57854
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS04G40630
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS04G53390
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS04G53400
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS04G53410
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS04G53430
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS05G44530
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS06G14060
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS06G45720
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS06G45730
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS07G01140
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS07G07270
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS07G46160
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS08G01320
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS08G03470
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS08G03480
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS08G03490
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS08G03500
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS08G03510
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS08G03530
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS08G03540
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS08G09830
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS08G12960
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS08G13000
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS08G13020
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS08G13030
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS08G13060
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS08G13070
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS08G13090
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS08G13180
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS08G13250
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS08G25240
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS08G31420
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS08G31430
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS08G31450
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS08G38700
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS08G40460
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS08G40490
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS08G41120
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS08G41150
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS08G41170
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS08G41180
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS08G41190
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS08G41200
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS08G41220
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS08G41230
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS08G41240
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS09G06890
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS09G16850
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS09G16870
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS10G28860
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS10G28870
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS10G28970
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS11G02070
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS11G24550
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS11G41260
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS11G41300
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS11G41310
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS11G41350
+29.5.11.4.5.2	protein.degradation.ubiquitin.E3.BTB/POZ Cullin3.BTB/POZ	LOC_OS12G02030

@@ -1,0 +1,36 @@
+BIN	Name	Gene_Count
+1	PS	303
+2	major CHO metabolism.synthesis.starch.starch synthase	120
+3	minor CHO metabolism.others	115
+4	glycolysis.cytosolic branch.phosphoglycerate mutase	93
+5	fermentation.PDC	33
+6	gluconeogenesis / glyoxylate cycle.malate dehydrogenase	11
+7	OPP.oxidative PP.glucose-6-phosphate 1-dehydrogenase (G6PD)	23
+8	TCA / organic transformation.carbonic anhydrases	150
+9	mitochondrial electron transport / ATP synthesis	132
+10	cell wall.degradation.pectate lyases and polygalacturonases	728
+11	lipid metabolism	513
+12	N-metabolism.misc	29
+13	amino acid metabolism	304
+14	S-assimilation.AKN	9
+15	metal handling	116
+16	secondary metabolism	582
+17	hormone metabolism.auxin.signal transduction	982
+18	Co-factor and vitamine metabolism	195
+19	tetrapyrrole synthesis	41
+20	stress	1134
+21	redox	280
+22	polyamine metabolism.synthesis.SAM decarboxylase	20
+23	nucleotide metabolism	180
+24	biodegradation of xenobiotics	30
+25	C1-metabolism	29
+26	misc.cytochrome P450	2595
+27	RNA	4660
+28	DNA.unspecified	1045
+29	protein	5516
+30	signalling	2695
+31	cell	2181
+32	micro RNA, natural antisense etc	2
+33	development.unspecified	635
+34	transport	1300
+35	not assigned.unknown	29577

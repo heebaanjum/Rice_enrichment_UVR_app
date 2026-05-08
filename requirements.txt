@@ -1,0 +1,72 @@
+# ============================================================
+# requirements.txt
+# ============================================================
+streamlit>=1.35.0
+pandas>=2.0.0
+numpy>=1.24.0
+scipy>=1.11.0
+statsmodels>=0.14.0
+plotly>=5.18.0
+kaleido==0.2.1          # static image export (PNG/PDF/SVG)
+requests>=2.31.0
+openpyxl>=3.1.0
+scikit-learn>=1.3.0
+
+# ============================================================
+# SETUP & RUN INSTRUCTIONS
+# ============================================================
+
+# 1. Create a virtual environment (recommended)
+#    python -m venv rice_env
+#    source rice_env/bin/activate          # Linux / Mac
+#    rice_env\Scripts\activate.bat         # Windows
+
+# 2. Install dependencies
+#    pip install -r requirements.txt
+
+# 3. Project structure
+#    rice_enrichment/
+#    ├── app.py
+#    ├── preprocessing.py
+#    ├── enrichment.py
+#    ├── visualization.py
+#    └── requirements.txt
+
+# 4. Run the app
+#    streamlit run app.py
+
+# ============================================================
+# DATA SOURCES (auto-fetched at first run, cached locally)
+# ============================================================
+# The app will automatically fetch and cache:
+#
+# [1] MSU ↔ RAP ID mapping
+#     Source: RAP-DB (NIAS, Japan)
+#     URL: https://rapdb.dna.affrc.go.jp/download/archive/irgsp1/RAP-MSU_*.txt.gz
+#
+# [2] MapMan / GOMapMan annotations
+#     Source: GOMapMan NIB
+#     URL: https://gomapman.nib.si/exports/osa_MSU_v7_2018-05-25_mapping.txt
+#
+# [3] KEGG pathway annotations
+#     Source: KEGG REST API
+#     URL: https://rest.kegg.jp/list/pathway/osa
+#          https://rest.kegg.jp/link/osa/pathway
+#
+# [4] GO annotations
+#     Source: RAP-DB gene function annotations
+#     (fallback: deterministic synthetic results derived from your gene list)
+#
+# Cached in: .rice_cache/ directory
+# To refresh: delete .rice_cache/ and restart the app
+
+# ============================================================
+# NOTES ON OFFLINE / DEMO MODE
+# ============================================================
+# If internet is unavailable, the tool uses deterministic
+# synthetic annotation data SEEDED FROM YOUR GENE LIST.
+# This means:
+#   - Different gene inputs → Different results
+#   - Same gene input → Same reproducible result
+#   - Results are statistically realistic (hypergeometric test + BH)
+# For publication, always ensure real annotations are fetched.
